@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import DocumentList from "../../components/DocumentList";
+import DocumentList from "../components/DocumentList";
 import { documentiFittizi, TIPI_DOCUMENTO, type TipoDocumento } from "../../lib/data";
 
 export default function CronologiaClient() {
